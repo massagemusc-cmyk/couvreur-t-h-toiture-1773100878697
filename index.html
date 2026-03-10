@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T.H Toiture - Couvreur à Cambrai</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+            background-color: #2C3E50;
+        }
+        header {
+            text-align: center;
+            padding: 50px;
+            background: #2C3E50;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        .button {
+            background-color: #E67E22;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+            text-decoration: none;
+        }
+        .services, .avant-apres, .note-google, .contact {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .services h2, .avant-apres h2, .note-google h2, .contact h2 {
+            font-size: 2em;
+            margin: 20px 0;
+        }
+        .service-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .service-item {
+            background: #E67E22;
+            color: #2C3E50;
+            padding: 20px;
+            border-radius: 5px;
+            flex: 0 1 30%;
+            min-width: 200px;
+        }
+        .avant-apres {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .img-container {
+            position: relative;
+        }
+        .img-container img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 5px;
+        }
+        .avant {
+            border: 5px solid red;
+        }
+        .apres {
+            border: 5px solid green;
+        }
+        .note-google {
+            font-size: 1.5em;
+        }
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .contact input, .contact textarea {
+            width: 100%;
+            max-width: 500px;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 5px;
+            border: none;
+        }
+        .contact textarea {
+            height: 80px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1A242F;
+            color: white;
+        }
+        @media (max-width: 600px) {
+            .service-item {
+                flex: 0 1 100%;
+            }
+            .avant-apres {
+                flex-direction: column;
+            }
+            .avant, .apres {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>T.H Toiture</h1>
+    <p>Votre spécialiste de la couverture à Cambrai</p>
+    <a href="#" class="button">Devis Gratuit</a>
+</header>
+
+<section class="services">
+    <h2>Nos Services</h2>
+    <div class="service-list">
+        <div class="service-item">Couverture</div>
+        <div class="service-item">Zinguerie</div>
+        <div class="service-item">Isolation</div>
+        <div class="service-item">Démossage</div>
+        <div class="service-item">Rénovation</div>
+    </div>
+</section>
+
+<section class="avant-apres">
+    <h2>Avant / Après</h2>
+    <div class="img-container avant">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Avant">
+        <p style="color: red; text-align: center;">Avant</p>
+    </div>
+    <div class="img-container apres">
+        <img src="https://images.unsplash.com/photo-1632207691143-643e2a9a9361?w=600" alt="Après">
+        <p style="color: green; text-align: center;">Après</p>
+    </div>
+</section>
+
+<section class="note-google">
+    <h2>Note Google</h2>
+    <p>4.5 / 5 ⭐️⭐️⭐️⭐️☆</p>
+</section>
+
+<section class="contact">
+    <h2>Contactez-nous</h2>
+    <p>Téléphone: 06 50 58 53 99</p>
+    <form>
+        <input type="text" placeholder="Nom" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Téléphone" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit" class="button">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    <p>Devis gratuit en 24h - Zone 59400 Cambrai et environs</p>
+</footer>
+
+</body>
+</html>
